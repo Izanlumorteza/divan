@@ -25,7 +25,7 @@
 
 ### خواندن و بازنشر
 
-در سایت می‌توانید شعر را جست‌وجو کنید، متنش را کپی کنید، پیوندش را به اشتراک بگذارید یا پوستر آن را دریافت کنید. برای بازنشر، لطفاً نام شاعر و پیوند مجموعه را همراه شعر بیاورید.
+در سایت می‌توانید شعر را جست‌وجو کنید، متنش را کپی کنید، پیوندش را به اشتراک بگذارید یا پوستر آن را دریافت کنید. [بازنشر اشعار](./LICENSE) تنها با ذکر نام شاعر و پیوند منبع مجاز است.
 
 </div>
 
@@ -49,7 +49,7 @@ I love classical Persian poetry, philosophy, and Iranian history. I write in Per
 
 ### Reading and sharing
 
-The site presents the poems in Nastaliq script. You can search the collection, copy a poem, share its link, or download a poster. Please include my name and a link to the collection when sharing a poem.
+The site presents the poems in Nastaliq script. You can search the collection, copy a poem, share its link, or download a poster. [Republication](./LICENSE) requires crediting the poet and including the source link.
 
 ### About this repository
 
